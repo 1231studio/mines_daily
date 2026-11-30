@@ -1,10 +1,10 @@
 {
-    "seq":  8,
+    "seq":  10,
     "needBuild":  11,
-    "url":  "https://1231studio.github.io/mines_daily/ota-test/w8.zip",
-    "sha256":  "6fc2a112d1d390e8c9fe6ab15d52d622c6679d3f3eff1ccbf9bff9733d454ecc",
-    "size":  1019363,
-    "commit":  "4d42f31+수정중",
-    "at":  "2026-11-16T01:25:45+09:00",
+    "url":  "https://1231studio.github.io/mines_daily/ota-test/w10.zip",
+    "sha256":  "90adc8789d172ed3759df52bce2455a45a38800dcdc30570efbf67c6338d70a0",
+    "size":  1025696,
+    "commit":  "400b471",
+    "at":  "2026-11-30T14:51:09+09:00",
     "channel":  "ota-test"
 }
