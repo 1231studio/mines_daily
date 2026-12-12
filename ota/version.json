@@ -1,10 +1,10 @@
 {
-    "seq":  10,
+    "seq":  11,
     "needBuild":  11,
-    "url":  "https://1231studio.github.io/mines_daily/ota/w10.zip",
-    "sha256":  "0a20897d97b12840ebd8300e2a6309b3f90929fd652b10754dcf5c62e0531778",
-    "size":  1025696,
-    "commit":  "3a9f5ec",
-    "at":  "2026-11-30T19:29:39+09:00",
+    "url":  "https://1231studio.github.io/mines_daily/ota/w11.zip",
+    "sha256":  "134d8a7b6036e3ebed289f669d41670ce9272f35851d5544bf060486c412f948",
+    "size":  1027092,
+    "commit":  "3df14ce",
+    "at":  "2026-12-12T23:05:21+09:00",
     "channel":  "ota"
 }
